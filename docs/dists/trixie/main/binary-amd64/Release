@@ -1,0 +1,6 @@
+Archive: trixie
+Component: main
+Origin: Periph
+Label: Periph
+Architecture: amd64
+Description: Periph peripheral chip drivers for Debian 13 (trixie) and Raspberry Pi OS

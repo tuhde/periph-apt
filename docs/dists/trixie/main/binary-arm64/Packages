@@ -1,0 +1,73 @@
+Package: libperiph-dev
+Source: periph
+Version: 1.6.1
+Architecture: arm64
+Maintainer: Till Uhde <till@uhde.com>
+Installed-Size: 4859
+Depends: libgpiod-dev (>= 2)
+Multi-Arch: same
+Homepage: https://github.com/tuhde/Periph
+Priority: optional
+Section: libdevel
+Filename: pool/main/p/periph/libperiph-dev_1.6.1_arm64.deb
+Size: 693376
+SHA256: 657008fbaf0d9d62f6b99faa7ef08867bdb1da1ec7aae04f383b6b9cc800fac1
+SHA1: ff3ff94b3bf2210ceb3b6d6207aee760396fa22f
+MD5sum: af4cc10ed6dde21aaf9e0774f9d898e3
+Description: peripheral chip drivers for Linux hosts (C++ development files)
+ Periph drives sensors, displays, converters, motor drivers and other
+ peripheral chips over I2C, SPI, UART and GPIO. Each chip has a Minimal
+ class that works out of the box and a Full class with the complete chip
+ functionality; all values are in SI units.
+ .
+ This package contains the static library libperiph.a, the C++17 headers,
+ a pkg-config file (periph) and a CMake package (find_package(periph),
+ target periph::periph).
+
+Package: python3-periph
+Source: periph
+Version: 1.6.1
+Architecture: all
+Maintainer: Till Uhde <till@uhde.com>
+Installed-Size: 3110
+Depends: python3:any
+Recommends: python3-smbus2, python3-spidev, python3-libgpiod (>= 2), python3-serial, python3-periphery
+Homepage: https://github.com/tuhde/Periph
+Priority: optional
+Section: python
+Filename: pool/main/p/periph/python3-periph_1.6.1_all.deb
+Size: 453636
+SHA256: 598011e7c3297b5205bc0e69a6560e6bf50b34ca103d994cd26b1c558a4f6acb
+SHA1: c233c8451b5a1d98dab06b343e1f06e863a5d2a6
+MD5sum: d99034562c578409b5cee043b301d675
+Description: peripheral chip drivers for Linux hosts (Python 3)
+ Periph drives sensors, displays, converters, motor drivers and other
+ peripheral chips over I2C, SPI, UART and GPIO. Each chip has a Minimal
+ class that works out of the box and a Full class with the complete chip
+ functionality; all values are in SI units.
+ .
+ This package contains the Python 3 module. The recommended packages provide
+ the Linux bus access (/dev/i2c-N, spidev, libgpiod v2, serial ports).
+
+Package: sigrok-decoders-periph
+Source: periph
+Version: 1.6.1
+Architecture: all
+Maintainer: Till Uhde <till@uhde.com>
+Installed-Size: 2783
+Depends: libsigrokdecode4
+Enhances: pulseview, sigrok-cli
+Homepage: https://github.com/tuhde/Periph
+Priority: optional
+Section: electronics
+Filename: pool/main/p/periph/sigrok-decoders-periph_1.6.1_all.deb
+Size: 304780
+SHA256: 5fc68ecc7904a3df9f3db3e220dff87d399b74b89f5d4c4da659f5f7ad6fe133
+SHA1: 6372025f8d1bccf50620ef3eb0b1762a46ab964d
+MD5sum: 26205516e60d816121c1c17fe32e7e19
+Description: sigrok protocol decoders for the Periph chips
+ Protocol decoders for libsigrokdecode that stack on the i2c, spi and uart
+ decoders and annotate register-level traffic of the peripheral chips
+ supported by Periph (sensors, displays, converters, motor drivers and more).
+ They show up in sigrok-cli and PulseView like the built-in decoders.
+
