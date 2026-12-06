@@ -2,37 +2,37 @@ Origin: Periph
 Label: Periph
 Suite: trixie
 Codename: trixie
-Date: Sun, 29 Nov 2026 17:20:25 UTC
+Date: Sun, 06 Dec 2026 21:10:21 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 Description: Periph peripheral chip drivers for Debian 13 (trixie) and Raspberry Pi OS
 MD5Sum:
- e73843f3f91134aa5a84660a730e2d69 2911 main/binary-amd64/Packages
- b78e57356e242d8fdaefda14d8fb0ea2 1231 main/binary-amd64/Packages.gz
+ 968f8c3db1e695e964b01f9290a0018d 2911 main/binary-amd64/Packages
+ 49754514cdd461b2c8b9e7d762906709 1224 main/binary-amd64/Packages.gz
  7a48a5bb6d50dbc9446c33e77be9da19 168 main/binary-amd64/Release
- a6229a43201bfaeadfea1cbe42251016 2911 main/binary-arm64/Packages
- 7c90f3c634d5665eac4b7ded9d787009 1225 main/binary-arm64/Packages.gz
+ 9660ff9a323333186defaf212a042190 2911 main/binary-arm64/Packages
+ 8a4035546951118b244729a2c3b25bea 1227 main/binary-arm64/Packages.gz
  bf25919647221aa5079ee040507f4bb5 168 main/binary-arm64/Release
- e1e33ac8bb539233cb2b5c68680ea24b 2911 main/binary-armhf/Packages
- cc9f6530557cbf8def16831e3ddfa7be 1228 main/binary-armhf/Packages.gz
+ 8f8db5e2912648eaae527cbb16b544a2 2911 main/binary-armhf/Packages
+ 58356a936d6983249fc18a3d9b507cf4 1228 main/binary-armhf/Packages.gz
  f9e664f20955e26516cb54e18ec79f16 168 main/binary-armhf/Release
 SHA1:
- f6397735acd56d3c58fa925afedb87aafc404816 2911 main/binary-amd64/Packages
- 1de944d47243570fc554ee38332ea30f68ed5951 1231 main/binary-amd64/Packages.gz
+ 91640bb6360df439bab5543afa558515baf7ddb4 2911 main/binary-amd64/Packages
+ 82ee107b31f9bd95d7e224551efb461c1e16977c 1224 main/binary-amd64/Packages.gz
  3a7fb08c483160561f58c08fb3596132afe9bbaa 168 main/binary-amd64/Release
- f72ea311db2ca5e384763c9f1bf3107ced3f9309 2911 main/binary-arm64/Packages
- 898cb0771ffce7bcd11d0851772194b771e8d03b 1225 main/binary-arm64/Packages.gz
+ e495f745bb091b9aa9f7724ead7694aeac39d974 2911 main/binary-arm64/Packages
+ bbb70f76d9c58886373791a49c859f1af3186aba 1227 main/binary-arm64/Packages.gz
  05557f78f2e7130b38ef8a043056b216da8aafa8 168 main/binary-arm64/Release
- ad3bdbaa5b459c35a2296f87fee2ad4196ddfdf5 2911 main/binary-armhf/Packages
- c9e52342af4d2ca92db5019833b83efa0a788fb8 1228 main/binary-armhf/Packages.gz
+ 75a3b2555b0a7e1b5d3cbba78f28a3eaee9c658c 2911 main/binary-armhf/Packages
+ 60ac743ba4f5c058b860838828e12b31511baebd 1228 main/binary-armhf/Packages.gz
  01ea37301e10f588d0942fc059eeb28a1d3769ac 168 main/binary-armhf/Release
 SHA256:
- 3517e739c2e0c43284b3bf52e6092498c652aa30cd859b9fb4374142af249ff0 2911 main/binary-amd64/Packages
- 05737c1f081fe7fc8717e9b23484a03e4a81fcb2f7e03506ad235852d53a2ff1 1231 main/binary-amd64/Packages.gz
+ f6fd07bb1c886e9bfa2359f9c4871fd53b0d2b98b0ff444a10337fbbf0654e7d 2911 main/binary-amd64/Packages
+ 06d5214617edac1cb8ab21ec2739a91bc96f9156f884dcd7c0af817bf55ba2e5 1224 main/binary-amd64/Packages.gz
  fa28abad08cd1cc9c11f3a6f07d31d13c45a57f2a536d9ced5427572aa7f57b5 168 main/binary-amd64/Release
- 524aaf2ac551e931f1758b90a709ffc71263ddb64a588fc19a130b40df5db30d 2911 main/binary-arm64/Packages
- c94cd7a2b3358059f292500c0bf2bdec4b839e72797123666926e87036df9681 1225 main/binary-arm64/Packages.gz
+ 25971bc1a39827ea08bfe7f9ffaa45cbecf7348590ccd5cdfc9dc70c34387be9 2911 main/binary-arm64/Packages
+ 14f56565f7065814fb7813b7c27ebe9ee5eb3119290747f846d6f10ce08552eb 1227 main/binary-arm64/Packages.gz
  9c482fe42444f7234f8d54e854bd4915d4db7919b170cb478e92699a880b2f78 168 main/binary-arm64/Release
- cca08aa0726ff77aed25d2bfa643176f6a558e857deeb27c0d4888b45cdc0822 2911 main/binary-armhf/Packages
- eac51cf454fde16ddeb3e247d2e605a2f60fdea2b16963d769e7e6da79173b38 1228 main/binary-armhf/Packages.gz
+ 88811ba197987696fa948d068f1b6576d9ff3e78fcde634143e3ca20713c9cec 2911 main/binary-armhf/Packages
+ 259f07e9b4d63fa6d2e0a04da0997f7656fa526950f659c0a8bdee521aab41a0 1228 main/binary-armhf/Packages.gz
  f2b817fdfa58691022257918bfc390b95c024224debbe3151bb5c543aa5b6cb5 168 main/binary-armhf/Release
