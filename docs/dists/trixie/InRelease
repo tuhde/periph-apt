@@ -5,53 +5,53 @@ Origin: Periph
 Label: Periph
 Suite: trixie
 Codename: trixie
-Date: Sun, 06 Dec 2026 21:10:21 UTC
+Date: Sat, 12 Dec 2026 10:00:13 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 Description: Periph peripheral chip drivers for Debian 13 (trixie) and Raspberry Pi OS
 MD5Sum:
- 968f8c3db1e695e964b01f9290a0018d 2911 main/binary-amd64/Packages
- 49754514cdd461b2c8b9e7d762906709 1224 main/binary-amd64/Packages.gz
+ 675901c4f5022d415d960dae00ab4416 2911 main/binary-amd64/Packages
+ d64d0480f019d50674de8bf1c2502b7f 1229 main/binary-amd64/Packages.gz
  7a48a5bb6d50dbc9446c33e77be9da19 168 main/binary-amd64/Release
- 9660ff9a323333186defaf212a042190 2911 main/binary-arm64/Packages
- 8a4035546951118b244729a2c3b25bea 1227 main/binary-arm64/Packages.gz
+ 6456284c36e1737c2b35c48762890382 2911 main/binary-arm64/Packages
+ 0971f654bd13324881ad98b7c24e02ff 1228 main/binary-arm64/Packages.gz
  bf25919647221aa5079ee040507f4bb5 168 main/binary-arm64/Release
- 8f8db5e2912648eaae527cbb16b544a2 2911 main/binary-armhf/Packages
- 58356a936d6983249fc18a3d9b507cf4 1228 main/binary-armhf/Packages.gz
+ af0e5e3f68e96c040887e66e5f167830 2911 main/binary-armhf/Packages
+ d896b13c91de611568ff49fd6428806f 1228 main/binary-armhf/Packages.gz
  f9e664f20955e26516cb54e18ec79f16 168 main/binary-armhf/Release
 SHA1:
- 91640bb6360df439bab5543afa558515baf7ddb4 2911 main/binary-amd64/Packages
- 82ee107b31f9bd95d7e224551efb461c1e16977c 1224 main/binary-amd64/Packages.gz
+ 3db80e77c4ffaa952e9035a94f7b673c8de3ef37 2911 main/binary-amd64/Packages
+ 93bf99b3ad24fe5cb3a368991aa6e3b425100941 1229 main/binary-amd64/Packages.gz
  3a7fb08c483160561f58c08fb3596132afe9bbaa 168 main/binary-amd64/Release
- e495f745bb091b9aa9f7724ead7694aeac39d974 2911 main/binary-arm64/Packages
- bbb70f76d9c58886373791a49c859f1af3186aba 1227 main/binary-arm64/Packages.gz
+ d9c5c0ab3a623cb8367a396bc7b66d760d8b2c7a 2911 main/binary-arm64/Packages
+ 620536204f3b15df9763ee2ccfad11f4a30d4bff 1228 main/binary-arm64/Packages.gz
  05557f78f2e7130b38ef8a043056b216da8aafa8 168 main/binary-arm64/Release
- 75a3b2555b0a7e1b5d3cbba78f28a3eaee9c658c 2911 main/binary-armhf/Packages
- 60ac743ba4f5c058b860838828e12b31511baebd 1228 main/binary-armhf/Packages.gz
+ 21b8db1957e115ea6ab83cdcde4706675112f902 2911 main/binary-armhf/Packages
+ 197be509491bde1e53e702d296cab74ad3645132 1228 main/binary-armhf/Packages.gz
  01ea37301e10f588d0942fc059eeb28a1d3769ac 168 main/binary-armhf/Release
 SHA256:
- f6fd07bb1c886e9bfa2359f9c4871fd53b0d2b98b0ff444a10337fbbf0654e7d 2911 main/binary-amd64/Packages
- 06d5214617edac1cb8ab21ec2739a91bc96f9156f884dcd7c0af817bf55ba2e5 1224 main/binary-amd64/Packages.gz
+ 70662499f57e2cb2f7080f286f33df636cf25ac2452ebcb7d476bd033f9c865d 2911 main/binary-amd64/Packages
+ c3b086997558df7e9255f40f33de8401ac1c01ef3403abf55755b220795997d7 1229 main/binary-amd64/Packages.gz
  fa28abad08cd1cc9c11f3a6f07d31d13c45a57f2a536d9ced5427572aa7f57b5 168 main/binary-amd64/Release
- 25971bc1a39827ea08bfe7f9ffaa45cbecf7348590ccd5cdfc9dc70c34387be9 2911 main/binary-arm64/Packages
- 14f56565f7065814fb7813b7c27ebe9ee5eb3119290747f846d6f10ce08552eb 1227 main/binary-arm64/Packages.gz
+ d87ae6c118cc3a32f0aee8a0ea19b72d28af75761a1dc6db11726d1b460ac1fd 2911 main/binary-arm64/Packages
+ 7afae865912a9abb5477c69fd864ac4a169c741683a7a4027d6b25e20755f6bc 1228 main/binary-arm64/Packages.gz
  9c482fe42444f7234f8d54e854bd4915d4db7919b170cb478e92699a880b2f78 168 main/binary-arm64/Release
- 88811ba197987696fa948d068f1b6576d9ff3e78fcde634143e3ca20713c9cec 2911 main/binary-armhf/Packages
- 259f07e9b4d63fa6d2e0a04da0997f7656fa526950f659c0a8bdee521aab41a0 1228 main/binary-armhf/Packages.gz
+ ba55e758561521ae66838a71c2e7f2186490ee7acadeb3735c7e859b70c335ea 2911 main/binary-armhf/Packages
+ a1f15a6ca66ebe19adcbffc6d7838109b6bb96c5bc1f7acf59e339206d871790 1228 main/binary-armhf/Packages.gz
  f2b817fdfa58691022257918bfc390b95c024224debbe3151bb5c543aa5b6cb5 168 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEEZazRyWKvfXbzen6PYN7d7ivoHYFAmsVzz0ACgkQPYN7d7iv
-oHYqWw//RpFpr+favnWjSvy6tYnwbfhyF/UT7KTbJoROiZivSP9aU8xAoWyWE7Oe
-m/2f5rr3oPZtm5gbZGYL9GyfFk8cVQR1dJ3UIrTTBRWRLM4ZsTxwAjYe2twjlt7m
-Yyu1hMFwMZ/Oa8+LBdL/a/vKoor+6d7+TsPcfhEbgay60Clo66rxmYVi7JnkzgkR
-g8h5ygNpQbFON9+VxURPRJ4Mq9K7b4suG69nVXAHwXeerLgwhh5oEH3KpzW81Pe/
-0wBp+03RnXjxPdDB7Emdb0Yp/fcyDEmXo/RQemwc8w3iHcQPUYkMTKlyCznKFeFm
-owi+WJJI3+2WM8bID6Q//QOkxz9jzMIePTkKpYs7ubOtR+eameykGG5tkIM+4YtX
-uBKWs8+1vwZQIIMOo2EKNqGJxbP0kKGjMCat8PDuOPziTId+H+Ushu0whiqTmeuZ
-dEgt6EYGOdNkfywWX20Gv213a+VTKD8H9LldhKciFqNn+klc/HEn9NqdZV0tH4ht
-xUjQT1K3Y/80PkeMZ0PwCR34lNJQaxVl9irbv379YkT61CRMcEdvk76TJuNPXLuv
-1iZWM0yfAJuTxME9VbAWWocwit95j+YhpSDMUyy5w1aQQSVRYBUrAlkpp34pEcOs
-mz3+bGmueXTK0904cYxg3hrQzI2MG+pJgIdYYPh3FxCbanppkD4=
-=nuLz
+iQIzBAEBCgAdFiEEEZazRyWKvfXbzen6PYN7d7ivoHYFAmsdGy0ACgkQPYN7d7iv
+oHav1hAAs3d6VK2HKFHKDg9xyuZ1iDhroBzSNE5ITu/yd9fmGj0ioFcYkTOpwII1
+NcqFxRmO2M3hSYl/GYdrNzQYofbJ6HrW2mqSyV11ivLPLUh3G4pNnVJvla/lElOP
+9StzmSpvj4Q4EReNpmeXAj79Kog59DrbHLr+Qw9b5uXbbLeACveKdQs5jCAJ503F
+jgHCUlv7Ai719YclsxyVn0Gffwi4zCrGw00iBNnKyIfR++QYyjjsCn7ZwkW56PE0
+OZnGIZxn+QM4aaSjj41s7L9cTk0gdNOXOy1rbNUU3t1+itn0y0GoGcNUytDLAbTo
+trVic4cdRn6GaLtvnUCLiQSgaKbWhvxg5lW4u5NDep+i3SG8WYDwNyONM63iecwu
+8iA+Sl+VoXVhCmMsUZRXm4zAog3/H33tEdYCTmhTIB/TdQx8yqR3UUcufTJrWDxf
+XATPRP40WwfEWiWkduTTavf+5OAtWzb28kMVqvpJiRm3ybywwKibq/eT4Qftu/Nv
+0LwhgzyBeQ2j3MZuPV5HaNmxC/oNU304+9sOsQbMFajLFo0mxdAysbtmvvwMcNCA
+M+6k8sRyaI4wC3h26xXeL5rmnfpnTz4UKfirV8oMpZM2vFEjRrL7iTYNLqQ9mD7b
+klHYeX7ABYsebawqQezCIyGN9ID8JOXs56gFqgRinFHBWMnEkrk=
+=6JP2
 -----END PGP SIGNATURE-----
